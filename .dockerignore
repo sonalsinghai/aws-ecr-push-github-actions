@@ -1,0 +1,14 @@
+.DS_Store
+.git
+.github
+.gitignore
+.history/
+.idea/
+.vscode/
+*.iml
+*.md
+IAM_ROLE_PERMISSIONS.json
+IAM_ROLE_POLICY.json
+README.md
+SECURITY_SETUP.md
+target
